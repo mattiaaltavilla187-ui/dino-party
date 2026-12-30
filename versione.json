@@ -1,1 +1,6 @@
-{"gioco": 1, "app": 3}
+{
+ "gioco": 2,
+ "file": "gioco-2.zip",
+ "sha256": "eac3000125aa1b28689c539845082f2555ebd17142a258ba3d740bc61cc3513e",
+ "app": 3
+}
